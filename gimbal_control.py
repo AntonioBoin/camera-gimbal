@@ -8,7 +8,7 @@ import servo_link
 
 # Where the gimbal is pointing right now
 pan_angle = cfg.PAN_HOME # stating current pan angle as 0
-tilt_angle = cfg.TILT_HOME # stating current tilt angle as 0
+tilt_angle = cfg.TILT_HOME # stating current tilt angle as 87
 flag_up = False
 
 
