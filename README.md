@@ -4,7 +4,7 @@ A pan/tilt camera gimbal I'm building from scratch. This is the code for moving 
 
 ![The gimbal: welded steel frame, servos, and ESP32 wiring](images/gimbal.jpg)
 
-I designed, fabricated, and MIG-welded the frame, and wired an ESP32 to the servo motors. The control software was written with the help of Claude Code.
+I designed, fabricated, and MIG-welded the frame, and wired an ESP32 to the servo motors.
 
 More photos and a video: [antonioboin.dev/projects](https://www.antonioboin.dev/projects#gimbal)
 
